@@ -7,24 +7,36 @@
     <title>projeto | index</title>
 </head>
 <body>
+
+    <div id="inicio">
+        <h1 id="titulo">Bem-vindo ao site</h1>
+        <p id="frase">Com grandes codigos vem grandes bugs</p>
+        <img src="./src/assets/logo.gif" alt="" id="imgHero">
+    </div>
     
     <header>
-        <h1>Meu App</h1>
+        <img src="./src/assets/logo2.gif" alt="luidi" id="logo">
+    
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="./src/pages/sobre.html">Sobre</a></li>
+                <li><a href="./src/pages/contato.html">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div>
+            <input type="button" class="cor" onclick="trocar('#3ae4b1')">
+            <input type="button" class="cor" onclick="trocar('#c13af2')">
+            <input type="button" class="cor" onclick="trocar('#fbff24')">
+        </div>
+
     </header>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="./src/pages/sobre.html">Sobre</a></li>
-            <li><a href="./src/pages/contato.html">Contato</a></li>
-        </ul>
-    </nav>
-
-    <div>
-        <input type="button" class="cor" onclick="trocar('#3ae4b1')">
-        <input type="button" class="cor" onclick="trocar('#c13af2')">
-        <input type="button" class="cor" onclick="trocar('#fbff24')">
-    </div>
+    <main>
+        <p id="texto"> Produtos em destaque</p>
+    </main>
 
     <script src="./src/script/script.js"></script>
 </body>
